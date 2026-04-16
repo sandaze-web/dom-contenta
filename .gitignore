@@ -1,0 +1,67 @@
+# --------------------
+# WordPress core
+# --------------------
+/wp-admin/
+/wp-includes/
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/cache/
+
+# --------------------
+# Plugins (если не разрабатываешь свои)
+# --------------------
+/wp-content/plugins/*
+!/wp-content/plugins/.gitkeep
+wp-content/ai1wm-backups/
+*.wpress
+# --------------------
+# Themes (если ты разрабатываешь свою тему — исключи её)
+# --------------------
+/wp-content/themes/*
+!/wp-content/themes/content-club/
+
+# --------------------
+# Node / сборка (если используется)
+# --------------------
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# --------------------
+# Env и конфиги
+# --------------------
+.env
+.env.local
+.env.production
+.env.staging
+
+# --------------------
+# Логи
+# --------------------
+*.log
+error_log
+debug.log
+
+# --------------------
+# OS мусор
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# IDE / Editor
+# --------------------
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# --------------------
+# Backup / temp
+# --------------------
+*.bak
+*.tmp
+*.swp
+*~

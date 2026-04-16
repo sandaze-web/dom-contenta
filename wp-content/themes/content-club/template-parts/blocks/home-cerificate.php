@@ -1,0 +1,37 @@
+<section class="sections offer-form">
+	<div class="container">
+		<div class="head_block head_block_center">
+			<h2 class="title_center">
+				<?= get_field('title_block'); ?>
+			</h2>
+		</div>
+		<div class="home_contacts">
+			<div class="left">
+				<span>Заполните форму</span>
+				<div>
+					<?= do_shortcode('[contact-form-7 id="5a06c58" title="Форма"]'); ?>
+				</div>
+			</div>
+			<div class="right">
+				<span>Или свяжитесь с нами напрямую</span>
+				<div class="row">
+					<div>
+						<a href="tel:<?= get_field('phone', 'options') ?>" class="phone">
+							<p>Позвонить</p>
+						</a>
+					</div>
+					<div>
+						<a href="<?= get_field('telegram', 'options'); ?>" class="tg">
+							<p>Написать в <br>Telegram</p>
+						</a>
+					</div>
+					<div>
+						<a href="<?= get_field('whats_app', 'options'); ?>" class="wh">
+							<p>Написать в <br>WhatsApp</p>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>

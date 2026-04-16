@@ -1,0 +1,495 @@
+# Translation of Plugins - Two Factor Authentication - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Two Factor Authentication - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-05-27 12:16:32+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Two Factor Authentication - Stable (latest release)\n"
+
+#: simba-tfa/templates/admin-settings.php:206
+msgid "Don't send us the translation file directly - plugin authors do not have access to the wordpress.org translation system (local language teams do)."
+msgstr "Не присылайте нам файл перевода напрямую - авторы плагина не имеют доступа к системе переводов wordpress.org (локальные языковые группы имеют)."
+
+#: simba-tfa/templates/admin-settings.php:206
+msgid "If you want to translate this plugin, please go to %s"
+msgstr "Если вы хотите перевести этот плагин, перейдите по ссылке %s."
+
+#: simba-tfa/templates/admin-settings.php:206
+msgid "the wordpress.org translation website."
+msgstr "на сайт переводов wordpress.org."
+
+#: simba-tfa/templates/admin-settings.php:156
+msgid "WooCommerce integration"
+msgstr "Интеграция с WooCommerce"
+
+#: simba-tfa/simba-tfa.php:1312
+msgid "(you must enter the current code: %s)"
+msgstr "(вы должны ввести текущий код: %s)"
+
+#: simba-tfa/includes/tfa_frontend.php:65
+msgid "To enable TFA, you must enter the current code."
+msgstr "Для включения TFA, вы должны ввести текущий код."
+
+#: simba-tfa/includes/tfa_frontend.php:73
+msgid "The TFA code you entered was incorrect."
+msgstr "Введенный вами код TFA неверен."
+
+#: simba-tfa/simba-tfa.php:1470
+msgid "The indicated user could not be found."
+msgstr "Указанный пользователь не найден."
+
+#: simba-tfa/templates/admin-settings.php:70
+#: simba-tfa/templates/admin-settings.php:191
+msgid "Trusted devices"
+msgstr "Доверенные устройства"
+
+#: simba-tfa/templates/admin-settings.php:190
+msgid "Make TFA compulsory"
+msgstr "Сделать TFA обязательной"
+
+#: simba-tfa/templates/admin-settings.php:77
+msgid "Allowing users to mark a device as trusted so that a two-factor code is only needed once in a specified number of days (instead of every login) is a feature of the Premium version of this plugin."
+msgstr "Возможность помечать устройство как доверенное, чтобы двухфакторный код требовался только один раз в указанное количество дней (вместо каждого входа в систему), является функцией Premium-версии этого плагина."
+
+#: simba-tfa/templates/admin-settings.php:74
+msgid "Choose which user roles are permitted to mark devices they login on as trusted. This feature requires browser cookies and an https (i.e. SSL) connection to the website to work."
+msgstr "Выберите какие роли пользователей смогут помечать устройства как доверенные, на которых они входят. Для работы этой функции требуются cookie файлы браузера и соединение https (т.е. SSL) с веб-сайтом."
+
+#: simba-tfa/templates/admin-settings.php:190
+msgid "require your users to set up TFA to be able to log in, after an optional grace period."
+msgstr "требовать, чтобы ваши пользователи настроили TFA для возможности входа в систему после дополнительного льготного периода."
+
+#: simba-tfa/templates/admin-settings.php:191
+msgid "allow privileged (or all) users to mark a device as trusted and thereby only needing to supply a TFA code upon login every so-many days (e.g. every 30 days) instead of on each login."
+msgstr "разрешить привилегированным (или всем) пользователям помечать устройство как надежное и, таким образом, ему нужно только предоставлять код TFA при входе в систему каждые столько дней (например, каждые 30 дней), а не при каждом входе в систему."
+
+#: simba-tfa/simba-tfa.php:1310
+msgid "(Current code: %s)"
+msgstr "(Текущий код: %s)"
+
+#: simba-tfa/providers/totp/loader.php:413
+msgid "Setting up"
+msgstr "Настройка"
+
+#: simba-tfa/providers/totp/loader.php:410
+msgid "Setting up - either scan the code, or type in the private key"
+msgstr "Настройка - отсканируйте код, либо введите закрытый ключ вручную"
+
+#: simba-tfa/templates/user-settings.php:41
+msgid "N.B. Getting your TFA app/device to generate the correct code depends upon a) you first setting it up by entering or scanning the code below into it, and b) upon your web-server and your TFA app/device agreeing upon the UTC time (within a minute or so). The current UTC time according to the server when this page loaded: %s, and in the time-zone you have configured in your WordPress settings: %s"
+msgstr "ПРИМЕЧАНИЕ: Получение правильного кода в вашем TFA приложении/устройстве зависит от следующих пунктов, а) Сначала вы должны настроить приложение/устройство, введя или отсканировав в него приведенный ниже код, и б) ваш веб-сервер и ваше TFA приложение/устройство должны быть согласованы по времени (разница не более минуты или около того). Текущее время UTC в соответствии с сервером, когда эта страница загружалась: %s, или согласно часовому поясу, который вы указали в настройках WordPress: %s"
+
+#: simba-tfa/templates/settings-intro-notices.php:25
+msgid "If you activate two-factor authentication, then verify that your two-factor application and this page show the same One-Time Password (within a minute of each other) before you log out."
+msgstr "Если вы активируете двухфакторную аутентификацию, перед выходом из системы убедитесь, что в вашем двухфакторном приложении и на этой странице отображается один и тот же одноразовый код (в течение одной минуты)."
+
+#: simba-tfa/templates/settings-intro-notices.php:13
+#: simba-tfa/templates/settings-intro-notices.php:17
+msgid "The site-wide administration options are here."
+msgstr "Администрирование настроек для всего сайта здесь."
+
+#: simba-tfa/providers/totp/loader.php:421
+msgid "Otherwise, you can type the textual private key (shown below) into your app. Always keep private keys secret."
+msgstr "В противном случае вы можете ввести текстовый закрытый ключ (показанный ниже) в свое приложение. Всегда держите секретные ключи в секрете."
+
+#: simba-tfa/providers/totp/loader.php:419
+msgid "For OTP apps that support using a camera to scan a setup code (below), that is the quickest way to set the app up (e.g. with Duo Mobile, Google Authenticator)."
+msgstr "Для приложений OTP, которые поддерживают использование камеры для сканирования установочного кода (ниже), это самый быстрый способ настройки приложения (например, с помощью Duo Mobile, Google Authenticator)."
+
+#: simba-tfa/simba-tfa.php:419
+msgid "2FA"
+msgstr "2FA"
+
+#: simba-tfa/providers/totp/loader.php:424
+msgid "an event based algorithm"
+msgstr "алгоритм основанный на событиях"
+
+#: simba-tfa/providers/totp/loader.php:424
+msgid "a time based algorithm"
+msgstr "алгоритм основанный на времени"
+
+#: simba-tfa/providers/totp/loader.php:424
+msgid "You are currently using %s, %s"
+msgstr "Сейчас вы используете %s, %s"
+
+#: two-factor-login.php:217
+msgid "Twitter"
+msgstr "Твиттер"
+
+#: two-factor-login.php:197
+msgid "Support"
+msgstr "Поддержка"
+
+#: simba-tfa/templates/admin-settings.php:183 two-factor-login.php:190
+msgid "Premium version"
+msgstr "Премиум версия"
+
+#: two-factor-login.php:202
+msgid "More free plugins"
+msgstr "Больше бесплатных плагинов"
+
+#: two-factor-login.php:212
+msgid "More premium plugins"
+msgstr "Больше премиум плагинов"
+
+#: simba-tfa/templates/admin-settings.php:50
+msgid "Choose which user roles will have two factor authentication available."
+msgstr "Выберите каким ролям пользователей будет доступна двухфакторная аутентификация."
+
+#: simba-tfa/templates/admin-settings.php:60
+msgid "Make two factor authentication compulsory"
+msgstr "Сделать двухфакторную аутентификацию обязательной"
+
+#: simba-tfa/templates/admin-settings.php:90
+msgid "XMLRPC requests"
+msgstr "XMLRPC запросы"
+
+#: simba-tfa/templates/admin-settings.php:197
+msgid "Personal support"
+msgstr "Персональная поддержка"
+
+#: simba-tfa/templates/admin-settings.php:204
+msgid "Translations"
+msgstr "Переводы"
+
+#: simba-tfa/includes/login-form-integrations.php:124
+#: simba-tfa/simba-tfa.php:1065 simba-tfa/simba-tfa.php:1470
+#: simba-tfa/simba-tfa.php:1507 simba-tfa/simba-tfa.php:1521
+#: simba-tfa/simba-tfa.php:1664
+msgid "Error:"
+msgstr "Ошибка:"
+
+#: simba-tfa/templates/user-settings.php:20
+msgid "Settings"
+msgstr "Настройки"
+
+#: simba-tfa/templates/user-settings.php:25
+msgid "Settings saved."
+msgstr "Настройки сохранены."
+
+#: simba-tfa/templates/user-settings.php:36
+msgid "Activate two factor authentication"
+msgstr "Активировать двухфакторную аутентификацию"
+
+#: two-factor-login.php:237
+msgid "Higher PHP version required"
+msgstr "Требуется более высокая версия PHP"
+
+#: two-factor-login.php:244
+msgid "PHP OpenSSL or mcrypt module required"
+msgstr "Требуется модуль PHP OpenSSL или mcrypt"
+
+#: simba-tfa/simba-tfa.php:441 simba-tfa/simba-tfa.php:1307
+msgid "Enabled"
+msgstr "Включено"
+
+#: simba-tfa/simba-tfa.php:444 simba-tfa/simba-tfa.php:1317
+msgid "Disabled"
+msgstr "Отключено"
+
+#: two-factor-login.php:133
+msgid "User settings"
+msgstr "Настройки пользователя"
+
+#: simba-tfa/providers/totp/loader.php:196
+msgid "Updating..."
+msgstr "Обновление..."
+
+#: simba-tfa/simba-tfa.php:1595
+msgid "Click to enter One Time Password"
+msgstr "Нажмите для ввода одноразового пароля"
+
+#: simba-tfa/simba-tfa.php:1596
+msgid "You have to enter a username first."
+msgstr "Вы должны сначала ввести имя пользователя."
+
+#: simba-tfa/providers/totp/loader.php:245
+msgid "Advanced settings"
+msgstr "Расширенные настройки"
+
+#: two-factor-login.php:222
+msgid "Lead developer's homepage"
+msgstr "Домашняя страница ведущего разработчика"
+
+#: simba-tfa/templates/admin-settings.php:192
+msgid "Manage all users centrally"
+msgstr "Управление всеми пользователями централизованно"
+
+#: simba-tfa/templates/admin-settings.php:189
+msgid "provide your users with one-time codes to use in case they lose their device."
+msgstr "предоставляет вашим пользователям одноразовые коды на случай утери их устройства."
+
+#: simba-tfa/templates/admin-settings.php:185
+msgid "It comes with these extra features:"
+msgstr "Поставляется со следующими дополнительными возможностями:"
+
+#: simba-tfa/templates/admin-settings.php:192
+msgid "enable, disable or see TFA codes for all your users from one central location."
+msgstr "включить, отключить или посмотреть TFA коды всех ваших пользователей из в одном месте."
+
+#: simba-tfa/templates/admin-settings.php:193
+msgid "More shortcodes"
+msgstr "Больше шорткодов"
+
+#: simba-tfa/templates/admin-settings.php:193
+msgid "flexible shortcodes allowing you to design your front-end settings page for your users exactly as you wish."
+msgstr "гибкие шорткоды позволяющие спроектировать настройки фрот-енда именно такими, какими хотите."
+
+#: simba-tfa/includes/tfa_frontend.php:181
+msgid "Saving..."
+msgstr "Сохранение..."
+
+#: simba-tfa/templates/shortcode-tfa-user-settings.php:8
+msgid "Two factor authentication is not available for your user."
+msgstr "Двухфакторная аутентификация недоступна для вашего пользователя."
+
+#: simba-tfa/simba-tfa.php:1317
+msgid "Disable two-factor authentication"
+msgstr "Отключить двухфакторную аутентификацию"
+
+#: simba-tfa/simba-tfa.php:1307
+msgid "Enable two-factor authentication"
+msgstr "Включить двухфакторную аутентификацию"
+
+#: simba-tfa/includes/login-form-integrations.php:124
+#: simba-tfa/simba-tfa.php:1065
+msgid "The one-time password (TFA code) you entered was incorrect."
+msgstr "Введённый вами одноразовый код неверен. "
+
+#: simba-tfa/templates/admin-settings.php:167
+msgid "Users' settings"
+msgstr "Настройки пользователей"
+
+#: simba-tfa/providers/totp/loader.php:384
+#: simba-tfa/providers/totp/loader.php:395
+msgid "Current one-time password"
+msgstr "Текущий одноразовый пароль"
+
+#: simba-tfa/templates/settings-intro-notices.php:5
+msgid "These are your personal settings."
+msgstr "Это ваши персональные настройки."
+
+#: simba-tfa/providers/totp/loader.php:530
+msgid "Click here and re-scan the QR-Code"
+msgstr "Нажмите сюда и снова просканируйте QR-код"
+
+#: simba-tfa/providers/totp/loader.php:376
+msgid "Current codes (login: %s)"
+msgstr "Текущие коды (вход: %s)"
+
+#: simba-tfa/providers/totp/loader.php:482
+msgid "Private key:"
+msgstr "Секретный ключ:"
+
+#: simba-tfa/providers/totp/loader.php:343
+#: simba-tfa/providers/totp/loader.php:436
+msgid "Reset private key"
+msgstr "Сбросить секретный ключ"
+
+#: simba-tfa/templates/admin-settings.php:173
+msgid "The Premium version of this plugin allows you to see and reset the TFA settings of other users."
+msgstr "Премиум версия этого плагина позволяет смотреть и сбрасывать настройки двухфакторной аутентификации других пользователей. "
+
+#. Plugin URI of the plugin
+#: two-factor-login.php
+msgid "https://www.simbahosting.co.uk/s3/product/two-factor-authentication/"
+msgstr "https://www.simbahosting.co.uk/s3/product/two-factor-authentication/"
+
+#. Author URI of the plugin
+#: two-factor-login.php
+msgid "https://www.simbahosting.co.uk"
+msgstr "https://www.simbahosting.co.uk"
+
+#: simba-tfa/templates/settings-intro-notices.php:5
+msgid "Nothing you change here will have any effect on other users."
+msgstr "Всё, что здесь настраивается, никак не влияет на других пользователей."
+
+#: simba-tfa/providers/totp/loader.php:343
+msgid "Warning: if you reset this key you will have to update your apps with the new one. Are you sure you want this?"
+msgstr "Предупреждение: если вы сбросите этот ключ, необходимо будет обновить ключ в используемом вами приложении. Вы действительно уверены, что хотите этого?"
+
+#: simba-tfa/templates/admin-settings.php:185
+msgid "If you want to say 'thank you' or help this plugin's development, or get extra features, then please take a look at the premium version of this plugin."
+msgstr "Если хотите сказать спасибо или помочь разработчикам, или получить какие-то дополнительные возможности, тогда обратите внимание на премиум версию данного плагина."
+
+#: simba-tfa/templates/admin-settings.php:116
+msgid "Your users can change this in their own settings if they want."
+msgstr "Ваши пользователи могут изменить это в их собственных настройках, если захотят."
+
+#: simba-tfa/providers/totp/loader.php:260
+msgid "Your counter on the server is currently on"
+msgstr "Ваш счётчик на сервере сейчас включен"
+
+#: two-factor-login.php:207
+msgid "WordPress backups"
+msgstr "Резервное копирование WordPress"
+
+#: simba-tfa/providers/totp/loader.php:209
+msgid "(update)"
+msgstr "(обновить)"
+
+#: simba-tfa/simba-tfa.php:1304
+msgid "N.B. This site is configured to forbid you to log in if you disable two-factor authentication after your account is %d days old"
+msgstr "Примечание: этот сайт настроен так, что вам запрещается вход, если вы отключили двухфакторную аутентификацию после того как ваша учётная запись стала старше %d дней"
+
+#: simba-tfa/templates/admin-settings.php:37
+msgid "N.B. These two-factor settings apply to your entire WordPress network. (i.e. They are not localised to one particular site)."
+msgstr "Примечание: Настройки двухфакторной аутентификации применяется целиком к вашей сети WordPress. (они не относятся к какому-то конкретному сайту)."
+
+#: simba-tfa/templates/admin-settings.php:25
+msgid "Two factor authentication is currently disabled via the TWO_FACTOR_DISABLE constant (which is mostly likely to be defined in your wp-config.php)"
+msgstr "Двухфакторная аутентификация в данный момент выключена через константу TWO_FACTOR_DISABLE (которая обычно определяется через файл wp-config.php)"
+
+#: simba-tfa/providers/totp/loader.php:528
+msgid "Please re-sync or you might not be able to log in if you generate more OTPs without logging in."
+msgstr "Пожалуйста, выполните повторную синхронизацию или вы не сможете войти, если вы сгенерируете дополнительные одноразовые пароли без выполнения успешного входа."
+
+#: simba-tfa/simba-tfa.php:1398
+msgid "Multisite Super Admin"
+msgstr "Мультисайт Супер администратор"
+
+#: simba-tfa/includes/tfa_frontend.php:185
+#: simba-tfa/providers/totp/loader.php:199
+msgid "Response:"
+msgstr "Ответ:"
+
+#: simba-tfa/templates/admin-settings.php:94
+msgid "XMLRPC is a feature within WordPress allowing other computers to talk to your WordPress install. For example, it could be used by an app on your tablet that allows you to blog directly from the app (instead of needing the WordPress dashboard)."
+msgstr "XMLRPC это функция в WordPress, позволяющая другим компьютерам общаться с вашим экземпляром WordPress. Например, она может использоваться приложением на вашем планшете для того, чтобы вести блог прямо из него, а не из консоли WordPress."
+
+#: simba-tfa/includes/tfa_frontend.php:97
+msgid "a time based"
+msgstr "на основе времени"
+
+#: simba-tfa/includes/tfa_frontend.php:97
+msgid "an event based"
+msgstr "на основе счётчика"
+
+#: simba-tfa/providers/totp/loader.php:224
+#: simba-tfa/providers/totp/loader.php:573
+msgid "HOTP (event based)"
+msgstr "HOTP (по счётчику - код будет доступен до тех пор, пока пользователь не запросит новый)"
+
+#: simba-tfa/providers/totp/loader.php:223
+#: simba-tfa/providers/totp/loader.php:573
+msgid "TOTP (time based - most common algorithm; used by Google Authenticator)"
+msgstr "TOTP (по времени - код будет доступен в течение 30 секунд с момента его получения, после чего он автоматически обновится. Это наиболее распространённый алгоритм, например, он используется в Google Authenticator)"
+
+#: simba-tfa/templates/admin-settings.php:97
+msgid "Unfortunately, XMLRPC also provides a way for attackers to perform actions on your WordPress site, using only a password (i.e. without a two-factor password). More unfortunately, authors of legitimate programmes using XMLRPC have not yet added two-factor support to their code."
+msgstr "К сожалению, XMLRPC также предоставляет возможность для выполнения атак на ваш сайт WordPress, используя только пароль (т.е. без двухфакторной аутентификации). Более того, часто авторы легальных программ, использующих XMLRPC, до сих пор так и не добавили поддержку двухфакторной аутентификации в их код."
+
+#: simba-tfa/templates/admin-settings.php:175
+msgid "Another way to do that is by using a user-switching plugin like this one."
+msgstr "Другой способ сделать это - использовать плагин для переключения пользователей, такой как этот. "
+
+#: simba-tfa/templates/admin-settings.php:197
+msgid "access to our personal support desk for 12 months."
+msgstr "персональный доступ к службе поддержки на 12 месяцев."
+
+#: simba-tfa/templates/admin-settings.php:64
+msgid "Requiring users to use two-factor authentication is a feature of the Premium version of this plugin."
+msgstr "Требование обязательного использования двухфакторной аутентификации пользователей это опция Премиум версии данного плагина."
+
+#: simba-tfa/templates/settings-intro-notices.php:28
+msgid "You should also bookmark the FAQs, which explain how to de-activate the plugin even if you cannot log in."
+msgstr "Вам также стоит добавить в закладки ЧаВо, где рассказано как отключить плагин в случае, если вы вдруг не можете войти."
+
+#. Description of the plugin
+#: two-factor-login.php
+msgid "Secure your WordPress login forms with two factor authentication - including WooCommerce login forms"
+msgstr "Защитите вашу форму авторизации WordPress с помощью двухфакторной аутентификации - включая формы авторизации WooCommerce."
+
+#: simba-tfa/providers/totp/loader.php:254
+msgid "Choose which algorithm for One Time Passwords you want to use."
+msgstr "Выберите какой алгоритм будет использоваться для генерации одноразовых паролей."
+
+#: simba-tfa/simba-tfa.php:1424
+msgid "Do require 2FA over XMLRPC (best option if you do not use XMLRPC or are unsure)"
+msgstr "Требовать 2FA через XMLRPC (если вы не используете XMLRPC, либо просто не уверены)"
+
+#: simba-tfa/simba-tfa.php:1423
+msgid "Do not require 2FA over XMLRPC (best option if you must use XMLRPC and your client does not support 2FA)"
+msgstr "Не требовать 2FA через XMLRPC (если вы используете XMLRPC и ваши приложения не имеют поддержки 2FA) "
+
+#: simba-tfa/simba-tfa.php:1507
+msgid "The site owner has forbidden you to login without two-factor authentication. Please contact the site owner to re-gain access."
+msgstr "Владелец сайта запретил вам вход без использования двухфакторной аутентификации. Пожалуйста, свяжитесь с владельцем сайта, чтобы получить доступ снова."
+
+#: simba-tfa/includes/tfa_frontend.php:180
+msgid "You have unsaved settings."
+msgstr "У вас есть несохраненные настройки."
+
+#: simba-tfa/simba-tfa.php:1521
+msgid "You are attempting to log in to an account that has two-factor authentication enabled; this requires you to also have two-factor authentication enabled on the account whose credentials you are using."
+msgstr "Вы пытаетесь войти под учётной записью для которой включена двухфакторная аутентификация. Для этого необходимо, чтобы также была включена двухфакторная аутентификация для учётной записи, что вы сейчас используете."
+
+#: simba-tfa/providers/totp/loader.php:526
+msgid "You need to resync your device for Two Factor Authentication since the OTP you last used is many steps ahead of the server."
+msgstr "Вам требуется повторно синхронизировать ваше устройство для Двухфакторной Ааутентификации по причине того, что с последнего момента использования вами одноразовых паролей на сервере произошло слишком много событий."
+
+#: simba-tfa/providers/totp/loader.php:524
+msgid "Two Factor Authentication re-sync needed"
+msgstr "Двухфакторная Аутентификация - требуется повторная синхронизация"
+
+#: two-factor-login.php:244
+msgid "The Two Factor Authentication plugin requires either the PHP openssl (preferred) or mcrypt module to be installed. Please ask your web hosting company to install one of them."
+msgstr "Плагину Двухфакторной Аутентификации требуется установленный любой модуль PHP openssl (предпочтительно) или mcrypt. Пожалуйста, обратитесь в службу поддержки вашего хостинга с просьбой установки одного из них."
+
+#: two-factor-login.php:155
+msgid "Two Factor Auth"
+msgstr "Two Factor Auth"
+
+#: simba-tfa/providers/totp/loader.php:446
+#: simba-tfa/templates/admin-settings.php:189
+msgid "Emergency codes"
+msgstr "Коды экстренного доступа"
+
+#: simba-tfa/providers/totp/loader.php:448
+msgid "One-time emergency codes are a feature of the Premium version of this plugin."
+msgstr "Одноразовые коды экстренного доступа доступны только в Премиум версии данного плагина."
+
+#: simba-tfa/includes/tfa_frontend.php:127
+msgid "No emergency codes left. Sorry."
+msgstr "Простите, но кодов экстренного доступа больше не осталось. "
+
+#: simba-tfa/includes/tfa_frontend.php:136
+#: simba-tfa/includes/tfa_frontend.php:150
+msgid "Save Settings"
+msgstr "Сохранить настройки"
+
+#: two-factor-login.php:269
+msgid "Two Factor Authentication (Version: %s) - Admin Settings"
+msgstr "Двухфакторная аутентификация (Версия: %s) - Настройки администратора"
+
+#: simba-tfa/templates/admin-settings.php:23
+msgid "Two Factor Authentication currently disabled"
+msgstr "Двухфакторная аутентификация в настоящее время отключена"
+
+#. Plugin Name of the plugin
+#: two-factor-login.php simba-tfa/simba-tfa.php:183
+#: simba-tfa/templates/user-settings.php:20 two-factor-login.php:155
+#: two-factor-login.php:171 two-factor-login.php:172
+msgid "Two Factor Authentication"
+msgstr "Двухфакторная аутентификация"
+
+#: two-factor-login.php:237
+msgid "The Two Factor Authentication plugin requires PHP version %s or higher - your current version is only %s."
+msgstr "Для плагина двухфакторной аутентификации требуется версия PHP %s или выше - ваша текущая версия %s."
+
+#: two-factor-login.php:145
+msgid "Plugin settings"
+msgstr "Настройки плагина"
+
+#: simba-tfa/simba-tfa.php:1598
+msgid "(check your OTP app to get this password)"
+msgstr "(откройте ваше приложение OTP, чтобы получить пароль)"
+
+#: simba-tfa/simba-tfa.php:1597
+msgid "One Time Password (i.e. 2FA)"
+msgstr "Одноразовый пароль (код TFA)"
